@@ -5,5 +5,6 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielJuan349&layout=donut-vertical" alt="GabrielJuan349" /></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GabrielJuan349&show_icons=true" alt="GabrielJuan349" /></p>
-[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
+<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark" alt="trophies" >
