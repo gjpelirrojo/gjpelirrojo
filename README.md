@@ -6,8 +6,5 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielJuan349&layout=donut-vertical" alt="GabrielJuan349" /></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GabrielJuan349&show_icons=true" alt="GabrielJuan349" /></p>
 
-<div>
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark" alt="trophies" >
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark&title=MultiLanguage,Repositories,Commits,Experience,Followers,Issues" alt="trophies" >
-  
-</div>
+<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=discord&title=MultiLanguage,Repositories,Commits,Experience,Followers,Issues" alt="trophies" >
+
