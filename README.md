@@ -8,6 +8,6 @@
 
 <div>
 <img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark" alt="trophies" >
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark&title=MultiLanguage, Repositories, Commits, Experience, Followers, Issues" alt="trophies" >
+<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=onedark&title=MultiLanguage,Repositories,Commits,Experience,Followers,Issues" alt="trophies" >
   
 </div>
