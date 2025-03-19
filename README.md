@@ -6,7 +6,6 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielJuan349&layout=donut-vertical" alt="GabrielJuan349" /></p>
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GabrielJuan349&show_icons=true" alt="GabrielJuan349" /></p>
 
-<<<<<<< HEAD
 
 <h1 align="center">Hey there! 👋 I'm Gabriel Juan</h1>
 
@@ -117,7 +116,4 @@ I am a Computer Engineering student specializing in Computing and an estusiast o
   </a>
 
 </p>
-=======
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=discord&title=MultiLanguage,Repositories,Commits,Experience,Followers,Issues" alt="trophies" >
->>>>>>> 2e4f17b8befb47157964da2bc06d3711500c81ef
 
