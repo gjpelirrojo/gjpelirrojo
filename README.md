@@ -1,32 +1,23 @@
 <h1 align="center">Hey there! 👋 I'm Gabriel Juan</h1>
 
-<h3 align="center">Computer Engineer · AI & Web Developer · Drone Pilot STS</h3>
+<h3 align="center">Final-Year Computer Engineering Student · AI & Web Developer · Drone Pilot STS</h3>
 
 <p align="center">
-  Computer Engineering student at <a href="https://www.uab.cat">UAB</a> specializing in Computing. Passionate about <strong>Artificial Intelligence</strong>, <strong>Robotics</strong>, and <strong>Full-Stack Web Development</strong>. Certified STS drone pilot and radio operator.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gabi-juan/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gabijuan872@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://gitlab.com/Mr_Gabriel">
-    <img src="https://img.shields.io/badge/-GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white"/>
-  </a>
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Coding Gif" width="500"/>
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+### 🌟 About Me
 
-- 🎓 **Computer Engineering** undergraduate at Universitat Autònoma de Barcelona (UAB), specializing in Computing
-- 🔭 Currently working on my **Bachelor's Thesis**: [OccultaShield](https://github.com/GabrielJuan349/OccultaShield) — AI-powered GDPR & European privacy law compliance tool
-- 🌱 Learning **Neural Networks**, **Rust**, and **Embedded Systems**
-- 🤖 Interested in **Machine Learning**, **Deep Learning**, **Robotics**, and **LLMs**
-- 🛩️ Certified **UAS STS Drone Pilot** (AESA, valid until 2029)
+Computer Engineering student at [UAB](https://www.uab.cat) specializing in Computing, with STS certification as a drone pilot and radio operator. Passionate about **Artificial Intelligence**, **Robotics**, and **Full-Stack Web Development**.
+I combine technical depth in **Deep Learning** and **IoT** with leadership experience in managing engineering projects.
+
+- 🔭 **Currently Working On:** [OccultaShield](https://github.com/GabrielJuan349/OccultaShield) — AI-powered GDPR & European privacy law compliance tool (Bachelor's Thesis)
+- 🏗️ **Project Manager & Web/Infra Coordinator** at [MEMEnginy UAB](https://github.com/MEMEnginy)
+- 🔬 **Technical Support Specialist** in Research at Universitat Autònoma de Barcelona
+- 🌱 **Learning:** Neural Networks, Rust, Embedded Systems & AI Agents
+- 👯 **Looking to Collaborate On:** Innovative ML/AI applications, robotics and full-stack solutions
 
 ---
 
@@ -34,9 +25,11 @@
 
 | Role | Company | Period |
 |------|---------|--------|
-| **Engineer Intern** | [SensingTex S.L](https://www.sensingtex.com) | Jun 2024 – Sep 2024 |
-| **Associate Project Manager & Junior Developer** | [Estratec360](https://www.estratec360.com/) | Aug 2021 – Jun 2023 |
-| **IT Support Technician** | [Estratec360](https://www.estratec360.com/) | Jun 2021 – Aug 2021 |
+| **Project Manager & Web/Infra Commission Coordinator** | [MEMEnginy UAB](https://www.memenginy.cat) | Oct 2025 – Present |
+| **Technical Sup. Specialist in Research - Tech** | [Universitat Autònoma de Barcelona](https://www.uab.cat) | Sep 2025 – Present |
+| **Engineer Intern** | [SensingTex S.L](https://www.sensingtex.com) | Jul 2024 – Sep 2024 |
+| **Sub-Project Manager & Junior Developer** | [Estratec360](https://www.estratec360.com/) | Aug 2021 – Jun 2023 |
+| **IT Support Technician** | [Estratec360](https://www.estratec360.com/) | Jul 2021 – Aug 2021 |
 
 ---
 
@@ -44,11 +37,11 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🛡️ [**OccultaShield**](https://github.com/GabrielJuan349/OccultaShield) | AI application for GDPR and European privacy law violation prevention. Bachelor's Thesis in Computer Engineering. | Python, AI, Angular, SurrealDB |
+| 🛡️ [**OccultaShield**](https://github.com/GabrielJuan349/OccultaShield) | AI application for GDPR and European privacy law violation prevention. Bachelor's Thesis. | Python, AI, Angular, SurrealDB |
 | 🤖 [**EYMO**](https://github.com/xavi-burgos99/eymo) | Compact robotic companion blending ML and generative AI for personalized interactive experiences. | Python, ML, GenAI, Robotics |
 | 🧠 [**TraceXR**](https://github.com/GabrielJuan349/TraceXR) | Meta Quest app for object/pattern tracking in Mixed Reality. Built at LAUZHACK for the Vitol challenge. | WebXR, YOLO11, EfficientNet-B7, Whisper |
 | 👴 [**IoT Elderly Monitoring**](https://github.com/SkullkyAI/IoT-Elderly-Monitoring) | IoT system for monitoring elderly individuals by detecting unusual movement and sound. | C, IoT, Sensors |
-| 🌐 [**Hack_FGC**](https://github.com/GabrielJuan349/Hack_FGC) | Inclusive train ticketing app for Ferrocarrils de la Generalitat de Catalunya. UAB The Hack 2024. | Accessibility, UX |
+| 🌐 [**Hack_FGC**](https://github.com/GabrielJuan349/Hack_FGC) | Inclusive train ticketing app using Google Gemini 1.5 Flash AI assistant. UAB The Hack 2024. | Generative AI, Accessibility |
 | 🏎️ [**CarsLegends**](https://github.com/CarsLegends/CarsLegends) | Cooperative driving playground game with obstacles and competition. | C++, OpenGL |
 
 ---
@@ -74,6 +67,7 @@
 ![Deno](https://img.shields.io/badge/Deno-000000?style=for-the-badge&logo=deno&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 #### Databases
 
@@ -109,6 +103,23 @@
 
 ---
 
+### 🎓 Certifications
+
+- 🛩️ **UAS STS Certificate** — AESA (2023 – 2029)
+- 🤗 **Certificate of Excellence: AI Agents Course** — Hugging Face (2025)
+- 🤗 **AI Agents Fundamentals** — Hugging Face (2025)
+
+---
+
+### 💜 Interests
+
+- 🤖 **Artificial Intelligence** — Exploring ML, Deep Learning, LLMs & AI Agents
+- 🚀 **Robotics** — Building intelligent systems that interact with the physical world
+- 🌐 **Web Development** — Full-stack solutions with modern frameworks
+- 🛠️ **Tech for Good** — Applying technology to solve real-world problems
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -121,6 +132,19 @@
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=GabrielJuan349&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+</p>
+
+---
+
+### 📫 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabi-juan/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:gabijuan872@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
