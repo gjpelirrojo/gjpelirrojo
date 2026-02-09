@@ -14,7 +14,7 @@ Computer Engineering student at [UAB](https://www.uab.cat) specializing in Compu
 I combine technical depth in **Deep Learning** and **IoT** with leadership experience in managing engineering projects.
 
 - 🔭 **Currently Working On:** [OccultaShield](https://github.com/GabrielJuan349/OccultaShield) — AI-powered GDPR & European privacy law compliance tool (Bachelor's Thesis)
-- 🏗️ **Project Manager & Web/Infra Coordinator** at [MEMEnginy UAB](https://github.com/MEMEnginy)
+- 🏗️ **Project Manager & Web/Infra Coordinator** at [MEMEnginy UAB](https://www.memenginy.cat)
 - 🔬 **Technical Support Specialist** in Research at Universitat Autònoma de Barcelona
 - 🌱 **Learning:** Neural Networks, Rust, Embedded Systems & AI Agents
 - 👯 **Looking to Collaborate On:** Innovative ML/AI applications, robotics and full-stack solutions
@@ -68,23 +68,38 @@ I combine technical depth in **Deep Learning** and **IoT** with leadership exper
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![WebXR](https://img.shields.io/badge/WebXR-%23000000.svg?style=for-the-badge&logo=webxr&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
 
 #### Databases
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SurrealDB](https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
-#### AI & Data Science
+#### Artificial Intelligence tecnologies
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO11-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge&logo=huggingface&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Open Source AI](https://img.shields.io/badge/Open_Source_AI_Models-FF4F00?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![OpenAI Whisper](https://img.shields.io/badge/OpenAI_Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white)
+
+#### Data Science
+
+![Jupyter](https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
+
 
 #### DevOps & Tools
 
@@ -100,14 +115,13 @@ I combine technical depth in **Deep Learning** and **IoT** with leadership exper
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Mosquitto](https://img.shields.io/badge/Mosquitto-%233C5280.svg?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
----
+#### IDEs & Editors
 
-### 🎓 Certifications
-
-- 🛩️ **UAS STS Certificate** — AESA (2023 – 2029)
-- 🤗 **Certificate of Excellence: AI Agents Course** — Hugging Face (2025)
-- 🤗 **AI Agents Fundamentals** — Hugging Face (2025)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -146,9 +160,3 @@ I combine technical depth in **Deep Learning** and **IoT** with leadership exper
     <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
-
----
-
-### 🌐 Languages
-
-🇪🇸 Spanish — Native · 🏳️ Catalan — Native · 🇬🇧 English — Advanced
